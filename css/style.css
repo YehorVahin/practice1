@@ -1,0 +1,17 @@
+body {
+}
+.container {
+  padding: 0 calc(50wv - 561px);
+}
+.menu__list {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.menu__list--item {
+  list-style: none;
+}
+.menu__list--link {
+  text-decoration: none;
+  text-transform: uppercase;
+}
