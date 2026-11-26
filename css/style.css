@@ -1,17 +1,54 @@
+@font-face {
+  font-family: "Roboto Local";
+  src: url(../fonts/Roboto-VariableFont_wdth\,wght.woff2);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto Local";
+  src: url(../fonts/Roboto-VariableFont_wdth\,wght.woff2);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --font-text:
+    "Roboto Local", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --line-height: 1.64;
+
+  --text-color: #000;
+  --accent-color: #34547a;
+  --main-bg: #eeeff1;
+  --main-text: #727272;
+
+  --container-size: 1110px;
+}
 body {
+  font-family: var(--font-text);
+  line-height: var(--line-height);
+  background-color: var(--main-bg);
+  color: var(--main-text);
 }
 .container {
-  padding: 0 calc(50wv - 561px);
+  padding: 0 calc(50wv - calc(calc(var(--container-size) + 12px) / 2));
 }
-.menu__list {
+.header__list {
   display: flex;
   justify-content: center;
   gap: 50px;
 }
-.menu__list--item {
+.header__item {
   list-style: none;
 }
 .menu__list--link {
   text-decoration: none;
   text-transform: uppercase;
+  color: var(--text-color);
+}
+.accent {
+  color: var(--accent-color);
+}
+.title {
+  font-size: 48px;
 }
