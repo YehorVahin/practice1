@@ -43,6 +43,14 @@ body {
   letter-spacing: 1.6px;
   cursor: pointer;
   text-transform: uppercase;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+.button:hover,
+.button:focus-visible {
+  background-color: #25405f;
+  transform: translateY(-2px);
 }
 .header {
   position: absolute;
@@ -50,6 +58,28 @@ body {
   left: 0;
   width: 100%;
   padding-top: 80px;
+}
+.header__toggle {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  border: 1px solid var(--text-color);
+  background-color: var(--button-text);
+  color: var(--text-color);
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+.header__toggle::-webkit-details-marker {
+  display: none;
+}
+.header__toggle:hover,
+.header__menu[open] .header__toggle {
+  background-color: var(--accent-color);
+  color: var(--button-text);
 }
 .header__list {
   display: flex;
@@ -62,11 +92,16 @@ body {
 .header__link:focus {
   text-decoration: underline;
 }
+.header__link:hover,
+.header__link:focus-visible {
+  color: var(--accent-color);
+}
 .header__link {
   text-decoration: none;
   text-transform: uppercase;
   color: var(--text-color);
   letter-spacing: 1.6px;
+  transition: color 0.3s ease;
 }
 .header__link.header__link--active {
   color: var(--accent-color);
@@ -214,4 +249,56 @@ body {
 .footer__copy {
   font-size: 13px;
   font-weight: 400;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+@media (min-width: 768px) {
+  .header__toggle {
+    display: none;
+  }
+  .header__menu::details-content {
+    content-visibility: visible;
+  }
+}
+@media (max-width: 1023px) {
+  .projects__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 24px;
+  }
+}
+@media (max-width: 767px) {
+  .header__list {
+    flex-direction: column;
+    gap: 0;
+    margin-top: 8px;
+    padding: 8px 20px;
+    background-color: var(--button-text);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  .header__link {
+    display: block;
+    padding: 12px 0;
+  }
+  .projects__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 16px;
+  }
+  .projects__item {
+    gap: 10px 12px;
+  }
+  .footer {
+    text-align: center;
+  }
+}
+@media (max-width: 479px) {
+  .projects__list {
+    grid-template-columns: 1fr 1fr;
+  }
+  .button {
+    width: 100%;
+    padding: 18px 24px;
+  }
 }
