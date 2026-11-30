@@ -39,4 +39,4 @@
 
 ## Публікація
 
-GitHub Pages: https://github.com/YehorVahin/practice1
+GitHub Pages: https://yehorvahin.github.io/practice1/
