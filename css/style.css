@@ -96,6 +96,12 @@ body {
 .header__link:focus-visible {
   color: var(--accent-color);
 }
+.header__link:focus-visible,
+.header__toggle:focus-visible,
+.button:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 4px;
+}
 .header__link {
   text-decoration: none;
   text-transform: uppercase;
@@ -236,6 +242,10 @@ body {
   background: none;
   cursor: pointer;
 }
+.video__play:focus-visible {
+  outline: 3px solid var(--button-text);
+  outline-offset: 4px;
+}
 .footer {
   background-color: var(--accent-color);
   color: var(--button-text);
@@ -260,6 +270,11 @@ img {
   }
   .header__menu::details-content {
     content-visibility: visible;
+  }
+}
+@supports not selector(::details-content) {
+  .header__toggle {
+    display: inline-block;
   }
 }
 @media (max-width: 1023px) {
@@ -295,10 +310,27 @@ img {
 }
 @media (max-width: 479px) {
   .projects__list {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .button {
     width: 100%;
     padding: 18px 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .button:hover,
+  .button:focus-visible {
+    transform: none;
+  }
+  .video__play:hover,
+  .video__play:focus-visible {
+    transform: translate(-50%, -50%);
   }
 }
