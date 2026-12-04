@@ -1,0 +1,38 @@
+@media (min-width: 768px) {
+  .header__toggle {
+    display: none;
+  }
+  .header__menu::details-content {
+    content-visibility: visible;
+  }
+}
+@supports not selector(::details-content) {
+  .header__toggle {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 767px) {
+  .header__list {
+    flex-direction: column;
+    gap: 0;
+    margin-top: 8px;
+    padding: 8px 20px;
+    background-color: $button-text;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  .header__link {
+    display: block;
+    padding: 12px 0;
+  }
+  .projects__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 16px;
+  }
+  .projects__item {
+    gap: 10px 12px;
+  }
+  .footer {
+    text-align: center;
+  }
+}

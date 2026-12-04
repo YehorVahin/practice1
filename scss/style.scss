@@ -1,0 +1,17 @@
+@use "normalize";
+
+@use "vars";
+@use "global";
+@use "parts/buttons";
+
+@use "parts/header";
+@use "parts/hero";
+@use "parts/about";
+@use "parts/projects";
+@use "parts/work";
+@use "parts/footer";
+
+@use "media/descktop";
+@use "media/tablets";
+@use "media/mobile";
+@use "media/reduce";

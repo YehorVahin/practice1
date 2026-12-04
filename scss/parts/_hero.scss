@@ -1,0 +1,16 @@
+.hero {
+  padding-top: 260px;
+  padding-bottom: 140px;
+}
+.hero__wrap {
+  max-width: 540px;
+}
+.hero__title {
+  font-size: 48px;
+  font-weight: 500;
+  margin: 0 0 60px 0;
+  color: $text-color;
+}
+.hero__description {
+  margin: 0 0 60px 0;
+}

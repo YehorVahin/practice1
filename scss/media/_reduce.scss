@@ -1,0 +1,17 @@
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .button:hover,
+  .button:focus-visible {
+    transform: none;
+  }
+  .video__play:hover,
+  .video__play:focus-visible {
+    transform: translate(-50%, -50%);
+  }
+}

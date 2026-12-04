@@ -1,0 +1,44 @@
+.button {
+  background-color: $accent-color;
+  color: $button-text;
+  padding: 23px 55px;
+  border: none;
+  letter-spacing: 1.6px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+.button:hover,
+.button:focus-visible {
+  background-color: #25405f;
+  transform: translateY(-2px);
+}
+.header__toggle {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  border: 1px solid $text-color;
+  background-color: $button-text;
+  color: $text-color;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+.header__toggle::-webkit-details-marker {
+  display: none;
+}
+.header__toggle:hover,
+.header__menu[open] .header__toggle {
+  background-color: $accent-color;
+  color: $button-text;
+}
+.header__toggle:focus-visible,
+.button:focus-visible {
+  outline: 3px solid $accent-color;
+  outline-offset: 4px;
+}

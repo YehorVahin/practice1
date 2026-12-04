@@ -1,0 +1,9 @@
+@media (max-width: 479px) {
+  .projects__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .button {
+    width: 100%;
+    padding: 18px 24px;
+  }
+}

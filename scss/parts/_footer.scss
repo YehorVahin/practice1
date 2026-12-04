@@ -1,0 +1,14 @@
+.footer {
+  background-color: $accent-color;
+  color: $button-text;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.footer__title {
+  font-size: 21px;
+  font-weight: 500;
+}
+.footer__copy {
+  font-size: 13px;
+  font-weight: 400;
+}
