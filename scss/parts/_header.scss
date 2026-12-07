@@ -1,4 +1,5 @@
 @use "../vars" as *;
+@use "../_mixins.scss" as *;
 .header {
   position: absolute;
   top: 0;
@@ -35,6 +36,5 @@
   color: $accent-color;
 }
 .header__link:focus-visible {
-  outline: 3px solid $accent-color;
-  outline-offset: 4px;
+  @include focus-ring;
 }

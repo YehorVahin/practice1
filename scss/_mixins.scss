@@ -1,3 +1,12 @@
+@use "vars" as *;
 @mixin text-center {
   text-align: center;
+}
+@mixin focus-ring(
+  $color: $accent-color,
+  $offset: $focus-offset,
+  $width: $focus-width
+) {
+  outline: $width solid $color;
+  outline-offset: $offset;
 }
